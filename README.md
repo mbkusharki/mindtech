@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MINDTECH Limited - Corporate Website
 
-## Getting Started
+Welcome to the official repository for the **MINDTECH Limited** corporate website. This platform is designed to provide a premium, intelligence-driven web presence, highlighting our expertise in AI Solutions, Software Development, Data Analytics, Cybersecurity, and Professional Training.
 
-First, run the development server:
+## 🌐 Live Site
+The website is automatically deployed via GitHub Actions and hosted on GitHub Pages.
+👉 **[View Live Website](https://mbkusharki.github.io/mindtech/)**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Tech Stack
+This project is built with modern, highly performant web technologies:
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Language:** TypeScript
+- **Styling:** CSS Modules with a custom dark-first design system
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Project Structure
+- `src/app/` - Contains the main Next.js routes (`/`, `/about`, `/services`, `/insights`, `/contact`).
+- `src/components/` - Reusable UI components (`Navbar.tsx`, `Footer.tsx`, `ServiceCard.tsx`).
+- `public/` - Static assets, including the vector logo (`logo.svg`).
+- `.github/workflows/` - CI/CD pipeline for automated deployment to GitHub Pages.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 💻 Local Development
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To run this project locally on your machine:
 
-## Learn More
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/mbkusharki/mindtech.git
+   cd mindtech
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **View the site:**
+   Open your browser and navigate to [http://localhost:3000/mindtech](http://localhost:3000/mindtech)
+   *(Note: The `/mindtech` base path is required locally to mirror the GitHub Pages production path).*
 
-## Deploy on Vercel
+## 🔄 Deployment
+This project is configured for seamless deployment to GitHub Pages. Whenever code is pushed to the `main` branch, a GitHub Action automatically builds the static site and deploys it.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Configuration details can be found in `next.config.ts` (static export enabled) and `.github/workflows/nextjs.yml`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built with precision for MINDTECH Limited.*
