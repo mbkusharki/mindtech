@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Gradients for the diamond border -->
+    <linearGradient id="gradTopRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="gradBottomLeft" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#1e3a8a" />
+    </linearGradient>
+    
+    <!-- Glow effect for the lightning bolt -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Diamond Shape (Two overlapping angled brackets) -->
+  <g transform="translate(200, 160)">
+    <!-- Top-Right facing bracket -->
+    <path d="M 0 -80 L 80 0 L 0 80" 
+          fill="none" 
+          stroke="url(#gradTopRight)" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+          
+    <!-- Bottom-Left facing bracket -->
+    <path d="M 0 -80 L -80 0 L 0 80" 
+          fill="none" 
+          stroke="url(#gradBottomLeft)" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+
+    <!-- Decorative Dots -->
+    <circle cx="-25" cy="-85" r="8" fill="#ffffff" />
+    <circle cx="25" cy="-85" r="8" fill="#4f46e5" />
+    <circle cx="-25" cy="85" r="8" fill="#4f46e5" />
+    <circle cx="25" cy="85" r="8" fill="#ffffff" />
+
+    <!-- Lightning Bolt -->
+    <path d="M 15 -45 L -25 10 L -5 10 L -15 50 L 25 -5 L 5 -5 Z" 
+          fill="#f8fafc" 
+          filter="url(#glow)" />
+  </g>
+
+  <!-- Text: MindTech -->
+  <text x="200" y="310" 
+        font-family="system-ui, -apple-system, sans-serif" 
+        font-weight="800" 
+        font-size="48" 
+        fill="#ffffff" 
+        letter-spacing="2" 
+        text-anchor="middle">MindTech</text>
+
+  <!-- Text: Limited -->
+  <text x="200" y="350" 
+        font-family="Georgia, serif" 
+        font-style="italic" 
+        font-weight="600" 
+        font-size="28" 
+        fill="#e2e8f0" 
+        letter-spacing="1" 
+        text-anchor="middle">Limited</text>
+</svg>

@@ -1,0 +1,154 @@
+.main {
+  min-height: 100vh;
+  padding-top: var(--nav-height);
+}
+
+.header {
+  padding: 6rem 0;
+  background: radial-gradient(circle at 50% 0%, rgba(59, 130, 246, 0.1) 0%, transparent 70%);
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.headerContainer {
+  max-width: 800px;
+}
+
+.title {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.missionSection {
+  background-color: var(--bg-secondary);
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .missionGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.missionCard {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 3rem;
+  transition: var(--transition-smooth);
+}
+
+.missionCard:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+}
+
+.iconWrapper, .iconWrapperTeal {
+  display: inline-flex;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.iconWrapper {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--accent-blue);
+}
+
+.iconWrapperTeal {
+  background: rgba(20, 184, 166, 0.1);
+  color: var(--accent-teal);
+}
+
+.missionCard h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.missionCard p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.positioningSection {
+  position: relative;
+  overflow: hidden;
+}
+
+.posContainer {
+  max-width: 800px;
+}
+
+.posContent h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.leadText {
+  font-size: 1.25rem;
+  color: var(--accent-blue);
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 4rem;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.featureItem {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.featureIcon {
+  color: var(--accent-teal);
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  margin-top: 0.25rem;
+}
+
+.featureItem h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.featureItem p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.ctaButtonPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--accent-blue);
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  box-shadow: 0 8px 24px var(--accent-glow);
+}
+
+.ctaButtonPrimary:hover {
+  background-color: var(--accent-blue-hover);
+  transform: translateY(-2px);
+  gap: 0.75rem;
+}
