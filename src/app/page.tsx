@@ -111,11 +111,11 @@ export default function Home() {
               className={styles.statsGrid}
             >
               <div className={styles.statCard}>
-                <h3 className="text-gradient">200+</h3>
+                <h3 className="text-gradient">20+</h3>
                 <p>Projects Delivered</p>
               </div>
               <div className={styles.statCard}>
-                <h3 className="text-gradient">50+</h3>
+                <h3 className="text-gradient">5+</h3>
                 <p>Enterprise Clients</p>
               </div>
               <div className={styles.statCard}>
