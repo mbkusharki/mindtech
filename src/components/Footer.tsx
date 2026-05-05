@@ -11,7 +11,7 @@ export default function Footer() {
       <div className={`container ${styles.footerGrid}`}>
         <div className={styles.brandCol}>
           <Link href="/" className={styles.logo}>
-            <Image src="/logo.svg" alt="MINDTECH Logo" width={40} height={40} className={styles.logoImage} />
+            <img src="/mindtech/logo.svg" alt="MINDTECH Logo" className={styles.logoImage} />
             <span className={styles.logoText}>MINDTECH</span>
           </Link>
           <p className={styles.description}>
